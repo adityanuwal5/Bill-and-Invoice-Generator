@@ -1,0 +1,108 @@
+.discount-chain {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+
+.discount-chain__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
+  border-radius: 20px;
+  padding: 3px 8px 3px 6px;
+}
+
+.discount-chain__plus {
+  font-size: 11px;
+  color: #818cf8;
+  margin-right: 1px;
+}
+
+.discount-chain__label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #4f46e5;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  margin-right: 2px;
+}
+
+.discount-chain__input {
+  width: 42px;
+  padding: 1px 3px;
+  font-size: 12px;
+  border: none;
+  background: transparent;
+  color: #1e293b;
+  outline: none;
+  font-weight: 500;
+}
+
+.discount-chain__pct {
+  font-size: 11px;
+  color: #4f46e5;
+  font-weight: 600;
+}
+
+.discount-chain__remove {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #a5b4fc;
+  font-size: 15px;
+  line-height: 1;
+  padding: 0 0 0 2px;
+  display: flex;
+  align-items: center;
+  transition: color 0.15s;
+  /* Larger tap target on mobile */
+  min-width: 22px;
+  min-height: 22px;
+  justify-content: center;
+}
+
+.discount-chain__remove:hover { color: #e53e3e; }
+
+.discount-chain__add-btn {
+  padding: 4px 10px;
+  border-radius: 20px;
+  border: 1.5px dashed #c7d2fe;
+  background: transparent;
+  color: #6366f1;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.3px;
+  /* Larger tap target */
+  min-height: 28px;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.discount-chain__add-btn:hover {
+  background: #eef2ff;
+  border-color: #818cf8;
+}
+
+.discount-chain__net-hint {
+  font-size: 11px;
+  color: #6366f1;
+  margin-top: 5px;
+}
+
+.discount-chain__net-hint strong { font-weight: 700; }
+
+/* ── Phone: slightly bigger touch targets ── */
+@media (max-width: 640px) {
+  .discount-chain__input {
+    width: 48px;
+    font-size: 13px;
+  }
+
+  .discount-chain__add-btn {
+    font-size: 12px;
+    padding: 5px 12px;
+  }
+}

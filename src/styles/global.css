@@ -1,0 +1,56 @@
+/* ── Reset & base ── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: #f1f5f9;
+}
+
+/* ── Page wrapper ── */
+.app-page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.25rem;
+}
+
+/* ── Invoice card shell ── */
+.app-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #e8edf5;
+  box-shadow:
+    0 4px 6px -1px rgba(26, 42, 94, 0.06),
+    0 2px 4px -1px rgba(26, 42, 94, 0.04);
+}
+
+/* ── Screen-reader only ── */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ── Phone ── */
+@media (max-width: 480px) {
+  .app-page {
+    padding: 0.5rem;
+    background: #f1f5f9;
+  }
+
+  .app-card {
+    border-radius: 14px;
+  }
+}

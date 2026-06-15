@@ -1,0 +1,200 @@
+.invoice-header {
+  background: linear-gradient(135deg, #1a2a5e 0%, #243580 60%, #2d44a0 100%);
+  padding: 1.25rem 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  border-radius: 20px 20px 0 0;
+}
+
+/* ════════════════════════════
+   LEFT — logo + invoice num
+════════════════════════════ */
+.invoice-header__left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+/* ── Logo block: icon + brand text side by side ── */
+.invoice-header__logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.invoice-header__logo-icon {
+  flex-shrink: 0;
+  /* subtle drop so the stacked pages feel lifted */
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.25));
+}
+
+.invoice-header__brand {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.invoice-header__brand-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: -0.2px;
+  white-space: nowrap;
+}
+
+.invoice-header__brand-sub {
+  font-size: 10px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.55);
+  text-transform: uppercase;
+  letter-spacing: 1.1px;
+}
+
+/* ── Vertical divider between logo & invoice number ── */
+.invoice-header__divider {
+  width: 1px;
+  height: 36px;
+  background: rgba(255, 255, 255, 0.2);
+  flex-shrink: 0;
+}
+
+/* ── Invoice number ── */
+.invoice-header__label {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.55);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin: 0 0 2px 0;
+}
+
+.invoice-header__number {
+  font-size: 19px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: -0.3px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* ════════════════════════════
+   CENTER — date chip
+════════════════════════════ */
+.invoice-header__date {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 14px;
+  padding: 10px 22px;
+}
+
+.invoice-header__date-label {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.55);
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  margin: 0 0 3px 0;
+}
+
+.invoice-header__date-value {
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+  margin: 0;
+}
+
+/* ════════════════════════════
+   RIGHT — export button
+════════════════════════════ */
+.invoice-header__export-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  color: #1a2a5e;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 20px;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.invoice-header__export-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+.invoice-header__export-btn:active {
+  transform: translateY(0);
+}
+
+/* ════════════════════════════
+   TABLET  ≤ 640px
+════════════════════════════ */
+@media (max-width: 640px) {
+  .invoice-header {
+    padding: 1rem 1.1rem;
+    border-radius: 14px 14px 0 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .invoice-header__left {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  /* Hide the divider when things stack */
+  .invoice-header__divider {
+    display: none;
+  }
+
+  .invoice-header__brand-name {
+    font-size: 14px;
+  }
+
+  .invoice-header__number {
+    font-size: 16px;
+  }
+
+  .invoice-header__date {
+    width: 100%;
+    padding: 8px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 10px;
+  }
+
+  .invoice-header__date-label {
+    margin-bottom: 0;
+  }
+
+  .invoice-header__export-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 11px 16px;
+  }
+}
+
+/* ════════════════════════════
+   PHONE  ≤ 400px
+════════════════════════════ */
+@media (max-width: 400px) {
+  .invoice-header__logo-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .invoice-header__brand-name {
+    font-size: 13px;
+  }
+}

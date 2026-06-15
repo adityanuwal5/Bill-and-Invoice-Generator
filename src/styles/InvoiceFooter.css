@@ -1,0 +1,46 @@
+.invoice-footer {
+  padding: 0.9rem 1.6rem;
+  background: #f8fafc;
+  border-top: 1px solid #f0f4f8;
+  border-radius: 0 0 20px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.invoice-footer__note {
+  font-size: 11px;
+  color: #94a3b8;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex: 1;
+  min-width: 0;
+}
+
+.invoice-footer__num {
+  font-size: 11px;
+  color: #cbd5e1;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 480px) {
+  .invoice-footer {
+    padding: 0.75rem 1rem;
+    flex-direction: column;
+    align-items: flex-start;
+    border-radius: 0 0 14px 14px;
+  }
+
+  .invoice-footer__note {
+    font-size: 10px;
+  }
+
+  .invoice-footer__num {
+    font-size: 10px;
+  }
+}
